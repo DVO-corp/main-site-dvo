@@ -17,6 +17,7 @@ import { landing as launchAiBuiltApp } from "./data/launch-ai-built-app";
 import { landing as deployLovableApp } from "./data/deploy-lovable-app";
 import { landing as replitMigration } from "./data/replit-migration";
 import { landing as boltAppHosting } from "./data/bolt-app-hosting";
+import { landing as appCrashesUnderTraffic } from "./data/app-crashes-under-traffic";
 import {
   LANDING_LOCALES,
   type Landing,
@@ -45,6 +46,7 @@ export const LANDINGS: Record<string, LandingEntry> = {
   "deploy-lovable-app": deployLovableApp,
   "replit-migration": replitMigration,
   "bolt-app-hosting": boltAppHosting,
+  "app-crashes-under-traffic": appCrashesUnderTraffic,
 };
 
 export const LANDING_SLUGS = Object.keys(LANDINGS);

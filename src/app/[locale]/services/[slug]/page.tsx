@@ -65,6 +65,7 @@ const LANDING_PHOTO: Record<string, string> = {
   "deploy-lovable-app": "/img/screens.webp",
   "replit-migration": "/img/wires.webp",
   "bolt-app-hosting": "/img/engineer.webp",
+  "app-crashes-under-traffic": "/img/rack.webp",
 };
 
 /** Landings that show a console mock-up under the hero. */
@@ -76,6 +77,7 @@ const DASHBOARD_LANDINGS = [
   "devops-outsourcing",
   "kubernetes",
   "launch-ai-built-app",
+  "app-crashes-under-traffic",
 ];
 
 export const dynamicParams = false;
@@ -161,6 +163,11 @@ export default async function LandingPage({ params }: { params: Params }) {
                       {plan.name}
                     </h3>
                     <p className="flex items-baseline gap-3">
+                      {plan.from && (
+                        <span className="text-lg text-muted-foreground">
+                          {plan.from}
+                        </span>
+                      )}
                       <span className="text-5xl font-semibold tracking-tight sm:text-6xl">
                         {plan.price}
                       </span>
@@ -187,7 +194,7 @@ export default async function LandingPage({ params }: { params: Params }) {
               ))}
             </ul>
             <div className="flex flex-col items-center gap-6 text-center">
-              <p className="measure max-w-3xl leading-snug text-muted-foreground">
+              <p className="measure max-w-3xl rounded-[1.75rem] bg-card px-7 py-6 text-lg leading-snug">
                 {landing.offer.note}
               </p>
               <Button asChild size="lg">

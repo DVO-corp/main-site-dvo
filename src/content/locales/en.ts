@@ -846,10 +846,13 @@ export const en = {
 
   seo: {
     home: {
-      title: "DVO Corp — DevOps team: AWS, Kubernetes, Terraform, CI/CD",
+      title: "DVO Corp — you build it with AI, we make it run. DevOps team",
       description:
-        "DevOps outsourcing from Ukraine: AWS and EKS infrastructure, Terraform, Kubernetes, CI/CD, monitoring, security, cost optimisation and ongoing operations. In your cloud or on our servers.",
+        "You build it with AI, we make it run: we launch and host apps made with Lovable, Bolt, Replit or Cursor from $49, and rescue the ones that fall over under traffic. DevOps team from Ukraine: AWS, Kubernetes, CI/CD, monitoring, in your cloud or on our servers.",
       keywords: [
+        "launch AI-built app",
+        "host vibe coded app",
+        "app crashes under traffic",
         "DevOps outsourcing",
         "DevOps as a service",
         "AWS DevOps consulting",

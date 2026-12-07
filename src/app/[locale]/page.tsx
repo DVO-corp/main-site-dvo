@@ -7,6 +7,7 @@ import { JsonLd } from "@/components/common/json-ld";
 import { SectionHeading } from "@/components/common/section-heading";
 import { Reveal } from "@/components/common/reveal";
 import { Hero } from "@/components/sections/hero";
+import { AiPitch } from "@/components/sections/ai-pitch";
 import { ServicesGrid } from "@/components/sections/services-grid";
 import { ShowcaseTiles } from "@/components/sections/showcase-tiles";
 import { InfraModels } from "@/components/sections/infra-models";
@@ -46,6 +47,7 @@ export default async function HomePage({
       <JsonLd data={graph([faqSchema(dict.home.faq.items)])} />
 
       <Hero locale={typedLocale} dict={dict} />
+      <AiPitch locale={typedLocale} />
       <ShowcaseTiles locale={typedLocale} dict={dict} />
       <ServicesGrid locale={typedLocale} dict={dict} />
 

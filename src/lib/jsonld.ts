@@ -146,7 +146,7 @@ export function serviceSchema(service: {
   name: string;
   description: string;
   url: string;
-  /** Fixed prices in USD, when the service is sold as a package. */
+  /** Starting prices in USD; the final price is quoted per project. */
   offers?: { name: string; amount: number }[];
 }): Json {
   return {
@@ -162,8 +162,11 @@ export function serviceSchema(service: {
           offers: service.offers.map((offer) => ({
             "@type": "Offer",
             name: offer.name,
-            price: offer.amount,
-            priceCurrency: "USD",
+            priceSpecification: {
+              "@type": "PriceSpecification",
+              minPrice: offer.amount,
+              priceCurrency: "USD",
+            },
             url: service.url,
           })),
         }

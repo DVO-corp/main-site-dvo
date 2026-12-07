@@ -13,7 +13,9 @@ export interface LandingOffer {
   title: string;
   plans: {
     name: string;
-    /** As shown, e.g. "$390". */
+    /** Small word before the price when it is a starting price: "from". */
+    from?: string;
+    /** As shown, e.g. "$49". */
     price: string;
     /** The same amount as a number, for structured data (USD). */
     amount: number;
