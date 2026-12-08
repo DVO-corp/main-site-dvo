@@ -7,7 +7,7 @@ import { Button } from "@/components/ui/button";
 import { Reveal } from "@/components/common/reveal";
 
 /**
- * The band under the home hero for people who built an app with an AI tool.
+ * The band under the home hero: the company slogan and the two launch/rescue entry points.
  * Shown only in the locales that have the landings it links to.
  */
 export function AiPitch({ locale }: { locale: Locale }) {

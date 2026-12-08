@@ -145,14 +145,14 @@ export const aiPitch: Record<
   { title: string; text: string; launch: string; rescue: string }
 > = {
   en: {
-    title: "You build it with AI. We make it run.",
-    text: "Made a site, a bot or an app with Lovable, Bolt, Replit, Cursor or Claude? You do not have to learn servers. Send us the code — we put it online, keep it up and get the alert when it breaks. From $49 to launch and from $9 a month; you get the final price before we start.",
+    title: "You build. We run.",
+    text: "You make the product — on your own, with a team or with an AI tool like Lovable, Bolt, Replit or Cursor. We put it online, keep it up and get the alert when it breaks, so you do not have to learn servers. From $49 to launch and from $9 a month for a small app; you get the final price before we start.",
     launch: "Launch my app",
     rescue: "My app is live and falling over",
   },
   uk: {
-    title: "Ви будуєте з AI. Ми робимо так, щоб це працювало.",
-    text: "Зробили сайт, бота чи застосунок у Lovable, Bolt, Replit, Cursor або Claude? Вчити сервери не обов'язково. Надішліть код — ми виведемо його онлайн, стежитимемо, щоб він працював, і першими дізнаємось, коли щось зламалось. Від $49 за запуск і від $9 на місяць; остаточну ціну називаємо до початку.",
+    title: "Ви створюєте. Ми запускаємо й підтримуємо.",
+    text: "Ви робите продукт — самі, з командою чи з AI-інструментом на кшталт Lovable, Bolt, Replit або Cursor. Ми виводимо його онлайн, стежимо, щоб він працював, і першими дізнаємось, коли щось зламалось, — вчити сервери вам не доведеться. Від $49 за запуск і від $9 на місяць для невеликого застосунку; остаточну ціну називаємо до початку.",
     launch: "Запустити мій застосунок",
     rescue: "Мій застосунок працює і падає",
   },

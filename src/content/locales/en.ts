@@ -846,9 +846,9 @@ export const en = {
 
   seo: {
     home: {
-      title: "DVO Corp — you build it with AI, we make it run. DevOps team",
+      title: "DVO Corp — you build, we run. DevOps team",
       description:
-        "You build it with AI, we make it run: we launch and host apps made with Lovable, Bolt, Replit or Cursor from $49, and rescue the ones that fall over under traffic. DevOps team from Ukraine: AWS, Kubernetes, CI/CD, monitoring, in your cloud or on our servers.",
+        "You build, we run: a DevOps team from Ukraine that launches, hosts and supports your product — AWS, Kubernetes, CI/CD, monitoring, in your cloud or on our servers. Small apps, including ones made with Lovable, Bolt, Replit or Cursor, from $49; every project gets its final price before work starts.",
       keywords: [
         "launch AI-built app",
         "host vibe coded app",
