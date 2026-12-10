@@ -6,7 +6,7 @@ export const landing: LandingEntry = {
     seo: {
       title: "You build it with AI. We make it run — from $49 | DVO Corp",
       description:
-        "Built a site, bot or app with Lovable, Bolt, Replit, Cursor or Claude and cannot get it online? Send the code. We launch it at your own address and keep it running. From $49 once and from $9 a month; unusual projects are priced individually before any work. No servers to learn.",
+        "Built a site, bot or app with Lovable, Bolt, Replit, Cursor or Claude and cannot get it online? Send the code — we launch and run it. From $49, then from $9 a month.",
       keywords: [
         "launch AI-built app",
         "deploy vibe coded app",
@@ -87,7 +87,7 @@ export const landing: LandingEntry = {
     seo: {
       title: "Ви будуєте з AI. Ми запускаємо — від $49 | DVO Corp",
       description:
-        "Зробили сайт, бота чи застосунок у Lovable, Bolt, Replit, Cursor або Claude і не можете вивести його онлайн? Надішліть код. Запустимо на вашій адресі й стежитимемо, щоб працював. Від $49 разово і від $9 на місяць; нетипові проєкти оцінюємо індивідуально до початку робіт. Сервери вчити не треба.",
+        "Зробили сайт, бота чи застосунок у Lovable, Bolt, Replit, Cursor або Claude і не можете вивести онлайн? Надішліть код — запустимо. Від $49 і від $9 на місяць.",
       keywords: [
         "запустити застосунок зроблений з AI",
         "вайбкодинг деплой",

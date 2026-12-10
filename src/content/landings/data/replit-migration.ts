@@ -6,7 +6,7 @@ export const landing: LandingEntry = {
     seo: {
       title: "Move your app off Replit — a flat price from $9 a month | DVO Corp",
       description:
-        "Replit bill growing with every visitor? We move your app to our servers with all its data and keep it running for a flat monthly price. From $49 to move, from $9 a month; the final price is named before any work.",
+        "Replit bill growing with every visitor? We move your app and its data to our servers and run it for a flat monthly price. From $49 to move, from $9 a month.",
       keywords: [
         "move off Replit",
         "Replit alternative hosting",
@@ -78,7 +78,7 @@ export const landing: LandingEntry = {
     seo: {
       title: "Переїзд із Replit — фіксована ціна від $9 на місяць | DVO Corp",
       description:
-        "Рахунок Replit росте з кожним відвідувачем? Переносимо застосунок на наші сервери з усіма даними й тримаємо його за фіксовану місячну ціну. Від $49 за переїзд, від $9 на місяць; остаточну ціну називаємо до початку робіт.",
+        "Рахунок Replit росте з кожним відвідувачем? Переносимо застосунок із даними на наші сервери за фіксовану місячну ціну. Від $49 за переїзд, від $9 на місяць.",
       keywords: [
         "переїзд з Replit",
         "альтернатива Replit хостинг",

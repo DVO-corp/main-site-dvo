@@ -6,7 +6,7 @@ export const landing: LandingEntry = {
     seo: {
       title: "Put your Bolt app online for real — from $49 | DVO Corp",
       description:
-        "Built an app with Bolt and it shows a white screen once published, or you want it on your own address with backups? Send the project. From $49 to launch, from $9 a month; individual cases are priced before any work.",
+        "Bolt app shows a white screen once published, or you want it on your own address with backups? Send the project. From $49 to launch, from $9 a month.",
       keywords: [
         "host Bolt app",
         "deploy Bolt.new app",
@@ -78,7 +78,7 @@ export const landing: LandingEntry = {
     seo: {
       title: "Застосунок із Bolt — онлайн по-справжньому, від $49 | DVO Corp",
       description:
-        "Зробили застосунок у Bolt, а після публікації білий екран, або хочете його на власній адресі з бекапами? Надішліть проєкт. Від $49 за запуск, від $9 на місяць; індивідуальні випадки оцінюємо до початку робіт.",
+        "Застосунок із Bolt показує білий екран після публікації або потрібна власна адреса з бекапами? Надішліть проєкт. Від $49 за запуск, від $9 на місяць.",
       keywords: [
         "хостинг застосунку Bolt",
         "деплой Bolt.new",

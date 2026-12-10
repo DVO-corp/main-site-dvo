@@ -6,7 +6,7 @@ export const landing: LandingEntry = {
     seo: {
       title: "Put your Lovable app online for real — from $49 | DVO Corp",
       description:
-        "Built an app in Lovable and want it on your own address, with your users' data backed up and someone watching it? Send the project. From $49 to launch, from $9 a month; unusual projects are priced individually first.",
+        "Built an app in Lovable and want it on your own address, with backups and someone watching it? Send the project. From $49 to launch, from $9 a month.",
       keywords: [
         "deploy Lovable app",
         "host Lovable app",
@@ -78,7 +78,7 @@ export const landing: LandingEntry = {
     seo: {
       title: "Застосунок із Lovable — онлайн по-справжньому, від $49 | DVO Corp",
       description:
-        "Зробили застосунок у Lovable і хочете його на власній адресі, з бекапом даних користувачів і людиною, яка за ним стежить? Надішліть проєкт. Від $49 за запуск, від $9 на місяць; нетипові проєкти спершу оцінюємо індивідуально.",
+        "Зробили застосунок у Lovable і хочете його на власній адресі, з бекапами й наглядом? Надішліть проєкт. Від $49 за запуск, від $9 на місяць.",
       keywords: [
         "деплой Lovable",
         "хостинг застосунку Lovable",

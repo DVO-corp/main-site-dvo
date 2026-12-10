@@ -5,7 +5,7 @@ export const landing: LandingEntry = {
     seo: {
       title: "DevOps outsourcing — a DevOps team for your product | DVO Corp",
       description:
-        "DevOps as a service from Ukraine: infrastructure as code, Kubernetes, CI/CD, monitoring and ongoing operations. One-off projects or monthly support, in your cloud or on our servers.",
+        "DevOps as a service from Ukraine: infrastructure as code, Kubernetes, CI/CD, monitoring and operations. One-off projects or monthly support, in your cloud or ours.",
       keywords: [
         "DevOps outsourcing",
         "DevOps as a service",
@@ -106,7 +106,7 @@ export const landing: LandingEntry = {
     seo: {
       title: "DevOps аутсорсинг — команда DevOps для вашого продукту | DVO Corp",
       description:
-        "DevOps як сервіс: інфраструктура як код, Kubernetes, CI/CD, моніторинг і постійний супровід. Разові проєкти або щомісячна підтримка — у вашій хмарі чи на наших серверах.",
+        "DevOps як сервіс: інфраструктура як код, Kubernetes, CI/CD, моніторинг і супровід. Разові проєкти або щомісячна підтримка — у вашій хмарі чи на наших серверах.",
       keywords: [
         "DevOps аутсорсинг",
         "DevOps аутсорс",

@@ -46,6 +46,18 @@ export const PRODUCTS = {
   },
 } as const;
 
+/**
+ * Search-engine ownership codes, rendered as meta tags on every page and on
+ * the root redirect page. An empty value renders nothing.
+ *
+ * Bing: Bing Webmaster Tools → Add site → "HTML Meta Tag" → paste only the
+ * value of `content="…"` here. (Importing the site from Google Search
+ * Console inside Bing Webmaster Tools needs no code at all.)
+ */
+export const VERIFICATION = {
+  bing: "",
+} as const;
+
 export const SOCIAL = [
   { id: "telegram", label: "Telegram", href: CONTACTS.telegramUrl },
   { id: "instagram", label: "Instagram", href: CONTACTS.instagramUrl },
@@ -57,7 +69,18 @@ export const SOCIAL = [
 
 export const LOCALES = ["uk", "en", "ru"] as const;
 export type Locale = (typeof LOCALES)[number];
+/**
+ * Ukraine is the primary market: the static fallback of the root redirect
+ * (no JavaScript, detection failed), the 404 page and the manifest.
+ */
 export const DEFAULT_LOCALE: Locale = "uk";
+
+/**
+ * hreflang `x-default`: the version for visitors whose language is none of
+ * ours (German, Polish, ...). It does not affect Ukrainian visitors, who
+ * match `uk-UA`.
+ */
+export const X_DEFAULT_LOCALE: Locale = "en";
 
 /** BCP-47 tags used for <html lang>, hreflang and Open Graph. */
 export const LOCALE_TAGS: Record<Locale, string> = {

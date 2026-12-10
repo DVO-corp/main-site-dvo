@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import {
-  DEFAULT_LOCALE,
+  X_DEFAULT_LOCALE,
   LEGAL_ROUTES,
   LOCALES,
   LOCALE_TAGS,
@@ -42,7 +42,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       for (const alt of LANDING_LOCALES) {
         languages[LOCALE_TAGS[alt]] = absoluteUrl(landingPath(alt, slug));
       }
-      languages["x-default"] = absoluteUrl(landingPath(DEFAULT_LOCALE, slug));
+      languages["x-default"] = absoluteUrl(landingPath(X_DEFAULT_LOCALE, slug));
 
       return {
         url: absoluteUrl(landingPath(locale, slug)),
@@ -60,7 +60,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       for (const alt of LOCALES) {
         languages[LOCALE_TAGS[alt]] = absoluteUrl(path(alt, route));
       }
-      languages["x-default"] = absoluteUrl(path(DEFAULT_LOCALE, route));
+      languages["x-default"] = absoluteUrl(path(X_DEFAULT_LOCALE, route));
 
       return {
         url: absoluteUrl(path(locale, route)),

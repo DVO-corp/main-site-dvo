@@ -6,7 +6,7 @@ export const landing: LandingEntry = {
     seo: {
       title: "App crashing on Railway, Vercel or Render? We take it over | DVO Corp",
       description:
-        "Your app got users and now it times out, restarts or the hosting bill has exploded. We find what is slowing it down, move it to our servers and keep it running for a flat price, quoted for your project before any work.",
+        "Your app got users and now it times out, restarts or the hosting bill has exploded. We find the bottleneck, move it to our servers and run it for a flat price.",
       keywords: [
         "app crashes under traffic",
         "Railway bill too high",
@@ -100,7 +100,7 @@ export const landing: LandingEntry = {
     seo: {
       title: "Застосунок падає на Railway, Vercel чи Render? Забираємо до себе | DVO Corp",
       description:
-        "У застосунку з'явились користувачі, і тепер він відповідає з помилками, перезапускається, а рахунок за хостинг вибухнув. Знаходимо, що його гальмує, переносимо на наші сервери й тримаємо за фіксовану ціну, яку називаємо для вашого проєкту до початку робіт.",
+        "Застосунок отримав користувачів і падає, перезапускається, а рахунок за хостинг зріс. Знаходимо причину, переносимо на наші сервери, тримаємо за фіксовану ціну.",
       keywords: [
         "застосунок падає під навантаженням",
         "Railway дорого",

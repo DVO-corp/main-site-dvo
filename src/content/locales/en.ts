@@ -848,7 +848,7 @@ export const en = {
     home: {
       title: "DVO Corp — you build, we run. Infrastructure engineering",
       description:
-        "You build, we run: an infrastructure engineering team from Ukraine that launches, hosts and supports your product — AWS, Kubernetes, CI/CD, monitoring, automation and AI integrations, in your cloud or on our servers. Small apps, including ones made with Lovable, Bolt, Replit or Cursor, from $49; every project gets its final price before work starts.",
+        "You build, we run. Infrastructure engineering from Ukraine: we launch, host and support your product on AWS and Kubernetes, with automation and AI integrations.",
       keywords: [
         "launch AI-built app",
         "host vibe coded app",
@@ -866,7 +866,7 @@ export const en = {
     services: {
       title: "Infrastructure engineering: DevOps, Kubernetes, Terraform, CI/CD | DVO Corp",
       description:
-        "Turnkey infrastructure, IaC, Kubernetes, CI/CD, monitoring and alerts, security, cost optimisation, high load, migration, support, hosting, custom APIs and AI agents.",
+        "Turnkey infrastructure, IaC, Kubernetes, CI/CD, monitoring, security, cost optimisation, high load, migration, support, hosting, custom APIs and AI agents.",
       keywords: [
         "DevOps services",
         "hire DevOps engineer",
@@ -900,7 +900,7 @@ export const en = {
     about: {
       title: "About DVO Corp — an engineering team from Ukraine",
       description:
-        "A small engineering team running its own production: cloud, Kubernetes, delivery, automation and AI integrations. Everything as code, a price before the work, no lock-in.",
+        "A small engineering team running its own production: cloud, Kubernetes, automation and AI integrations. Everything as code, a price before the work, no lock-in.",
       keywords: ["DVO Corp", "infrastructure engineering team", "DevOps team Ukraine", "DevOps freelancers"],
     },
     contact: {

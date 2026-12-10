@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import {
   COMPANY,
-  DEFAULT_LOCALE,
   LOCALES,
   LOCALE_TAGS,
   SITE_URL,
+  VERIFICATION,
+  X_DEFAULT_LOCALE,
   absoluteUrl,
   landingPath,
   path,
@@ -27,6 +28,11 @@ const OG_IMAGE = {
   height: 630,
   alt: `${COMPANY.name} — ${COMPANY.expansion}`,
 };
+
+/** Ownership meta tags; `undefined` while no code is configured. */
+export const VERIFICATION_META: Metadata["verification"] = VERIFICATION.bing
+  ? { other: { "msvalidate.01": VERIFICATION.bing } }
+  : undefined;
 
 /** Open Graph locale codes, which differ slightly from BCP-47 tags. */
 const OG_LOCALES: Record<Locale, string> = {
@@ -51,7 +57,7 @@ function compose(
   const languages: Record<string, string> = {};
   for (const alt of alternates) languages[LOCALE_TAGS[alt.locale]] = alt.url;
   const fallback =
-    alternates.find((alt) => alt.locale === DEFAULT_LOCALE) ?? alternates[0];
+    alternates.find((alt) => alt.locale === X_DEFAULT_LOCALE) ?? alternates[0];
   if (fallback) languages["x-default"] = fallback.url;
 
   return {
@@ -59,6 +65,7 @@ function compose(
     description: seo.description,
     keywords: seo.keywords,
     alternates: { canonical: url, languages },
+    verification: VERIFICATION_META,
     openGraph: {
       type: "website",
       siteName: COMPANY.name,
