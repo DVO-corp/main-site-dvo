@@ -17,41 +17,41 @@ form allows. Rules that keep them honest and consistent with the site:
 | Field | Value |
 | --- | --- |
 | Name | DVO Corp |
-| Category | DevOps / Cloud consulting / IT services |
+| Category | Infrastructure engineering (in directories: DevOps / Cloud consulting / IT services) |
 | Location | Ukraine (remote; clients in Ukraine and the EU) |
 | Languages | Ukrainian, English |
-| Services | AWS and EKS, Kubernetes, Terraform / IaC, CI/CD, monitoring, security, cost optimisation, migration, support, managed hosting, custom APIs |
+| Services | AWS and EKS, Kubernetes, Terraform / IaC, CI/CD, monitoring, security, cost optimisation, migration, support, managed hosting, custom APIs, automation, AI integrations |
 | Proof | Own product in production: https://metaplatho.com |
 | Site | https://dvocorp.com/uk/ (UA) · https://dvocorp.com/en/ (EN) |
 
 ## Tagline (≤ 60 characters)
 
-- UK: `DevOps-команда: AWS, Kubernetes, Terraform, супровід`
-- EN: `DevOps team: AWS, Kubernetes, Terraform, operations`
+- UK: `Інфраструктурна інженерія: хмара, автоматизація, AI`
+- EN: `Infrastructure engineering: cloud, automation, AI`
 
 ## Short description (≤ 160 characters)
 
-- UK: `Будуємо й супроводжуємо продакшн-інфраструктуру: AWS, Kubernetes, Terraform, CI/CD, моніторинг. У вашій хмарі або на наших серверах.`
-- EN: `We build and run production infrastructure: AWS, Kubernetes, Terraform, CI/CD, monitoring. In your cloud or on our servers.`
+- UK: `Будуємо й супроводжуємо продакшн-інфраструктуру: AWS, Kubernetes, CI/CD, автоматизація, AI-інтеграції. У вашій хмарі або на наших серверах.`
+- EN: `We build and run production infrastructure: AWS, Kubernetes, CI/CD, automation, AI integrations. In your cloud or on our servers.`
 
 ## Medium description (~500 characters)
 
 **UK**
 
-> DVO Corp — невелика команда DevOps-інженерів з України. Проєктуємо,
-> запускаємо й супроводжуємо продакшн-інфраструктуру: AWS та EKS, Kubernetes,
-> Terraform, CI/CD, моніторинг і алерти, безпека, оптимізація витрат на хмару,
-> міграції. Працюємо у ваших акаунтах або розміщуємо застосунок на власній
+> DVO Corp — невелика інженерна команда з України. Проєктуємо, будуємо й
+> супроводжуємо продакшн-інфраструктуру: AWS та EKS, Kubernetes, Terraform,
+> бази даних, CI/CD, моніторинг, безпека, оптимізація витрат на хмару,
+> міграції, автоматизація та AI-інтеграції. Працюємо у ваших акаунтах або розміщуємо застосунок на власній
 > інфраструктурі. Усе, що робимо, залишається у вас: код, документація,
 > доступи. Маємо власний продукт у продакшні — metaplatho.com. Ціну й строки
 > називаємо до початку робіт.
 
 **EN**
 
-> DVO Corp is a small team of DevOps engineers from Ukraine. We design, launch
-> and operate production infrastructure: AWS and EKS, Kubernetes, Terraform,
-> CI/CD, monitoring and alerting, security, cloud cost optimisation and
-> migrations. We work in your accounts or host your application on our own
+> DVO Corp is a small infrastructure engineering team from Ukraine. We design,
+> build and operate production infrastructure: AWS and EKS, Kubernetes,
+> Terraform, databases, CI/CD, monitoring, security, cloud cost optimisation,
+> migrations, automation and AI integrations. We work in your accounts or host your application on our own
 > infrastructure. Everything we build stays with you: code, documentation and
 > access. We run our own product in production — metaplatho.com. You get the
 > price and the timeline before the work starts.
@@ -133,11 +133,11 @@ DevOps / cloud consulting 60 · managed services 20 · custom software 20.
 
 ## Upwork / freelance marketplace profile
 
-**Title (EN):** `DevOps team — AWS, EKS/Kubernetes, Terraform, CI/CD, monitoring`
+**Title (EN):** `Infrastructure engineering — AWS, Kubernetes, Terraform, CI/CD, DevOps`
 
 **Overview (EN):**
 
-> We are a small DevOps team from Ukraine. We take a product from "it works on
+> We are a small infrastructure engineering team from Ukraine. We take a product from "it works on
 > a developer's laptop" to production that deploys itself and tells you when
 > something is wrong.
 >
@@ -162,7 +162,7 @@ DevOps / cloud consulting 60 · managed services 20 · custom software 20.
 
 **Overview (UK):**
 
-> Невелика команда DevOps-інженерів. Доводимо продукт від «працює в розробника
+> Невелика інженерна команда. Доводимо продукт від «працює в розробника
 > на ноутбуці» до продакшну, який деплоїться сам і повідомляє, коли щось не
 > так.
 >
@@ -181,11 +181,11 @@ DevOps / cloud consulting 60 · managed services 20 · custom software 20.
 
 ## LinkedIn company page
 
-- **Tagline:** `DevOps team: AWS, Kubernetes, Terraform, operations`
+- **Tagline:** `Infrastructure engineering: cloud, automation, AI`
 - **Industry:** IT Services and IT Consulting
 - **Size:** 2–10
 - **About:** the EN medium description above.
-- **Specialties:** DevOps, AWS, Amazon EKS, Kubernetes, Terraform,
+- **Specialties:** Infrastructure Engineering, DevOps, AWS, Amazon EKS, Kubernetes, Terraform,
   Infrastructure as Code, CI/CD, GitOps, Monitoring, Cloud Cost Optimization,
   Cloud Migration, Managed Hosting, API Development
 - **Button:** "Contact us" → `https://dvocorp.com/en/contact/`
@@ -193,14 +193,14 @@ DevOps / cloud consulting 60 · managed services 20 · custom software 20.
 ## Telegram
 
 **Account / channel bio (≤ 70 characters):**
-- UK: `DevOps-команда: AWS, Kubernetes, Terraform. dvocorp.com`
+- UK: `Інфраструктурна інженерія: хмара, автоматизація, AI. dvocorp.com`
 
 **Channel description (≤ 255 characters):**
-- UK: `DVO Corp — DevOps-команда. Пишемо про те, що робимо руками: AWS, Kubernetes, Terraform, CI/CD, моніторинг, витрати на хмару. Без реклами й переказів новин. Запит на роботу: @dvocorp · dvocorp.com`
+- UK: `DVO Corp — інженерна команда. Пишемо про те, що робимо руками: AWS, Kubernetes, Terraform, CI/CD, моніторинг, витрати на хмару. Без реклами й переказів новин. Запит на роботу: @dvocorp · dvocorp.com`
 
 **Pinned post (UK):**
 
-> Ми — DVO Corp, невелика команда DevOps-інженерів.
+> Ми — DVO Corp, невелика інженерна команда.
 >
 > Чим можемо бути корисні:
 > → інфраструктура під ключ в AWS та інших хмарах
@@ -208,6 +208,7 @@ DevOps / cloud consulting 60 · managed services 20 · custom software 20.
 > → моніторинг, алерти, бекапи, безпека
 > → аудит і зменшення рахунку за хмару
 > → супровід системи, яку будував хтось інший
+> → автоматизація та AI-інтеграції
 > → немає серверів — розмістимо застосунок у себе
 >
 > Опишіть завдання — відповімо планом і ціною: @dvocorp
@@ -228,8 +229,9 @@ Each post ends with one line: `Потрібно таке саме у вас — 
 ```markdown
 # DVO Corp
 
-DevOps team from Ukraine. We build and run production infrastructure:
-AWS and EKS, Kubernetes, Terraform, CI/CD, monitoring, security, cost control.
+Infrastructure engineering team from Ukraine. We build and run production
+infrastructure: AWS and EKS, Kubernetes, Terraform, CI/CD, monitoring,
+security, cost control, automation and AI integrations.
 
 - Site: https://dvocorp.com
 - Our product, running on our own infrastructure: https://metaplatho.com

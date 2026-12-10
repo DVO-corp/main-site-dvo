@@ -62,9 +62,9 @@ export const en = {
   home: {
     hero: {
       badge: "Deploy · Verify · Operate",
-      title: "DevOps team for products that have to stay up",
+      title: "Infrastructure engineering for products that have to stay up",
       subtitle:
-        "We design, launch and run production infrastructure: Kubernetes, Terraform, CI/CD, monitoring, security and cost control. In your AWS account, any other cloud, or on our servers.",
+        "We design, build and run what your product runs on: cloud architecture, Kubernetes, databases, CI/CD, automation and AI integrations. In your AWS account, any other cloud, or on our servers.",
       note: "Any stack — Python, Node.js, Go, PHP, Java. From a single service to a high-load platform.",
       panelTitle: "what you get",
       panel: [
@@ -666,7 +666,7 @@ export const en = {
   about: {
     hero: {
       badge: "About",
-      title: "A small team of DevOps engineers",
+      title: "A small engineering team",
       subtitle:
         "DVO stands for Deploy, Verify, Operate — the three things we do for a product. We are based in Ukraine and work remotely with companies in Ukraine and across Europe.",
     },
@@ -822,7 +822,7 @@ export const en = {
 
   footer: {
     tagline:
-      "DevOps team: production infrastructure, operations and custom APIs. Ukraine, working across Europe.",
+      "Infrastructure engineering: cloud, operations, automation and AI integrations. Ukraine, working across Europe.",
     navTitle: "Navigation",
     servicesTitle: "Services",
     contactTitle: "Contact",
@@ -846,13 +846,14 @@ export const en = {
 
   seo: {
     home: {
-      title: "DVO Corp — you build, we run. DevOps team",
+      title: "DVO Corp — you build, we run. Infrastructure engineering",
       description:
-        "You build, we run: a DevOps team from Ukraine that launches, hosts and supports your product — AWS, Kubernetes, CI/CD, monitoring, in your cloud or on our servers. Small apps, including ones made with Lovable, Bolt, Replit or Cursor, from $49; every project gets its final price before work starts.",
+        "You build, we run: an infrastructure engineering team from Ukraine that launches, hosts and supports your product — AWS, Kubernetes, CI/CD, monitoring, automation and AI integrations, in your cloud or on our servers. Small apps, including ones made with Lovable, Bolt, Replit or Cursor, from $49; every project gets its final price before work starts.",
       keywords: [
         "launch AI-built app",
         "host vibe coded app",
         "app crashes under traffic",
+        "infrastructure engineering",
         "DevOps outsourcing",
         "DevOps as a service",
         "AWS DevOps consulting",
@@ -863,9 +864,9 @@ export const en = {
       ],
     },
     services: {
-      title: "DevOps services: Terraform, Kubernetes, CI/CD, monitoring | DVO Corp",
+      title: "Infrastructure engineering: DevOps, Kubernetes, Terraform, CI/CD | DVO Corp",
       description:
-        "Turnkey infrastructure, IaC, Kubernetes, CI/CD, monitoring and alerts, security, cost optimisation, high load, migration, support, hosting and custom APIs.",
+        "Turnkey infrastructure, IaC, Kubernetes, CI/CD, monitoring and alerts, security, cost optimisation, high load, migration, support, hosting, custom APIs and AI agents.",
       keywords: [
         "DevOps services",
         "hire DevOps engineer",
@@ -897,10 +898,10 @@ export const en = {
       ],
     },
     about: {
-      title: "About DVO Corp — DevOps engineers from Ukraine",
+      title: "About DVO Corp — an engineering team from Ukraine",
       description:
-        "A small team of DevOps engineers running their own production. Everything as code, a price before the work, no lock-in.",
-      keywords: ["DVO Corp", "DevOps team Ukraine", "DevOps freelancers"],
+        "A small engineering team running its own production: cloud, Kubernetes, delivery, automation and AI integrations. Everything as code, a price before the work, no lock-in.",
+      keywords: ["DVO Corp", "infrastructure engineering team", "DevOps team Ukraine", "DevOps freelancers"],
     },
     contact: {
       title: "Contact DVO Corp — describe the task, get a plan and a price",

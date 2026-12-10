@@ -18,7 +18,7 @@ const target = path(DEFAULT_LOCALE);
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: "DVO Corp",
-  description: "DevOps team: production infrastructure, operations and custom APIs.",
+  description: "Infrastructure engineering: cloud, operations, automation and AI integrations.",
   alternates: {
     canonical: `${SITE_URL}${target}`,
   },

@@ -32,6 +32,7 @@ const AREA_SERVED = [
 ];
 
 const KNOWS_ABOUT = [
+  "Infrastructure engineering",
   "DevOps",
   "Amazon Web Services",
   "Amazon EKS",

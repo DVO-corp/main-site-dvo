@@ -1,9 +1,10 @@
 # DVO Corp (dvocorp.com)
 
-> DVO Corp is a small DevOps team from Ukraine. We design, launch and operate
-> production infrastructure for software products: AWS and EKS, Kubernetes,
-> Terraform / infrastructure as code, CI/CD, monitoring and alerting, security,
-> cloud cost optimisation, migrations and ongoing support. We work in the
+> DVO Corp is a small infrastructure engineering team from Ukraine. We design,
+> build and operate what software products run on: AWS and EKS, Kubernetes,
+> Terraform / infrastructure as code, databases, CI/CD, monitoring and alerting,
+> security, cloud cost optimisation, migrations, automation, AI integrations
+> and ongoing support. We work in the
 > client's cloud accounts or host applications on our own infrastructure, and
 > we ship single functions as pay-per-use API endpoints on our MetaPlatho
 > platform. Clients: startups and companies in Ukraine and across Europe.

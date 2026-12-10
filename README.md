@@ -1,8 +1,9 @@
 # DVO Corp — dvocorp.com
 
 Corporate site for **DVO Corp** (Deploy · Verify · Operate):
-a DevOps team that builds and runs production infrastructure (AWS, Kubernetes,
-Terraform, CI/CD, monitoring), hosts applications and ships custom APIs.
+an infrastructure engineering team that builds and runs production infrastructure
+(AWS, Kubernetes, Terraform, CI/CD, monitoring), hosts applications and ships
+custom APIs, automation and AI integrations.
 
 Trilingual (uk / en / ru; search landings in uk / en), statically exported, deployed to GitHub Pages on
 every push to `main`.

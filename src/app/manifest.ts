@@ -9,7 +9,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: `${COMPANY.name} — ${COMPANY.expansion}`,
     short_name: COMPANY.name,
     description:
-      "DevOps team: production infrastructure, operations and custom APIs.",
+      "Infrastructure engineering: cloud, operations, automation and AI integrations.",
     start_url: path(DEFAULT_LOCALE),
     display: "standalone",
     background_color: "#151618",

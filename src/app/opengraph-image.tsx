@@ -65,10 +65,10 @@ export default function OpengraphImage() {
               maxWidth: 940,
             }}
           >
-            DevOps team for products that have to stay up
+            Infrastructure engineering for products that have to stay up
           </span>
           <span style={{ color: "#9AA3B8", fontSize: 26, maxWidth: 900 }}>
-            Production infrastructure, operations and custom APIs. In your cloud or on our servers.
+            Cloud, operations, automation and AI integrations. In your cloud or on our servers.
           </span>
         </div>
 
